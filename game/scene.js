@@ -141,10 +141,10 @@
     ctx.fillText('WHEN THE ECHO KNOCKS', 10, 22);
     ctx.fillStyle = CREAM; ctx.font = 'bold 13px sans-serif';
     ctx.fillText('LEVEL ' + s.level.n + ' OF 128', 10, 40);
-    ctx.font = 'bold 14px sans-serif'; ctx.fillText(s.level.name, 278, 18);
+    ctx.font = 'bold 14px sans-serif'; ctx.fillText(s.level.name, 302, 18);
     ctx.font = '12px sans-serif'; ctx.fillStyle = '#d2be96';
-    ctx.fillText(s.level.district + ' · ' + s.tide.name + ' · echo ' + s.tide.echoWalk + 's', 278, 37);
-    pill(ctx, 618, 8, '1 Steal $' + s.level.bell + ' bell  2 Out unseen', 13);
+    ctx.fillText(s.level.district + ' · ' + s.tide.name + ' · echo ' + s.tide.echoWalk + 's', 302, 37);
+    pill(ctx, 640, 8, '1 Steal $' + s.level.bell + ' bell  2 Out unseen', 13);
     ctx.fillStyle = GOLD; ctx.font = 'bold 17px sans-serif';
     ctx.fillText('$' + s.purse, 782, 20);
     ctx.fillStyle = CREAM; ctx.font = '12px sans-serif';
